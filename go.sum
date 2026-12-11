@@ -39,8 +39,8 @@ github.com/labstack/echo/v5 v5.4.7 h1:u9lyNe8jeR2foESc3l+Pct6kN68WzU9LWCc6bCA96o
 github.com/labstack/echo/v5 v5.4.7/go.mod h1:4iEGNQiPPZnkfYpNR/L6fINd3NLiGWUD5+eBotFALas=
 github.com/lmittmann/tint v1.2.1 h1:zOadah+f+nSm3jZM044jOsqh0+vSfgG/d9Ota9a/TLE=
 github.com/lmittmann/tint v1.2.1/go.mod h1:HIS3gSy7qNwGCj+5oRjAutErFBl4BzdQP6cJZ0NfMwE=
-github.com/mailgun/mailgun-go/v5 v5.21.0 h1:a1tNeAHEqnzLUi22prp8myQL53wROvvD+m71TN8G8e8=
-github.com/mailgun/mailgun-go/v5 v5.21.0/go.mod h1:Owb0Xj42LlKShVgyGQ44mxVu5EVtYXldgWsTD/M2dPo=
+github.com/mailgun/mailgun-go/v5 v5.22.0 h1:jgp3Ow058uFftpR1M+55fg1JltKPV2j4740kQtoo8p0=
+github.com/mailgun/mailgun-go/v5 v5.22.0/go.mod h1:Owb0Xj42LlKShVgyGQ44mxVu5EVtYXldgWsTD/M2dPo=
 github.com/mattn/go-isatty v0.0.24 h1:tGZZoVgT/KiqK1c8ocVLeDS8BSWMRd47J3Lbz7vsReI=
 github.com/mattn/go-isatty v0.0.24/go.mod h1:nMCL3Zebbrt45jsMDgnfIwz6ydEQApk5oEI3HqDio6A=
 github.com/mitchellh/copystructure v1.2.0 h1:vpKXTN4ewci03Vljg/q9QvCGUDttBOGBIa15WveJJGw=
