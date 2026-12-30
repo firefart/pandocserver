@@ -28,7 +28,7 @@ require (
 	github.com/mailgun/mailgun-go/v5 v5.23.4 // indirect
 	github.com/mitchellh/copystructure v1.2.0 // indirect
 	github.com/mitchellh/reflectwalk v1.0.2 // indirect
-	github.com/oapi-codegen/runtime v1.10.1 // indirect
+	github.com/oapi-codegen/runtime v1.11.0 // indirect
 	github.com/stretchr/objx v0.9.0 // indirect
 	github.com/stretchr/testify v1.12.1 // indirect
 	github.com/technoweenie/multipartstreamer v1.0.1 // indirect
